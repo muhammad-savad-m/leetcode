@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/muhammad-savad-m/leetcode/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/muhammad-savad-m/leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/muhammad-savad-m/leetcode/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/muhammad-savad-m/leetcode/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/muhammad-savad-m/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/muhammad-savad-m/leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -203,4 +204,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/muhammad-savad-m/leetcode/tree/master/0014-longest-common-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/muhammad-savad-m/leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
