@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/muhammad-savad-m/leetcode/tree/master/2544-alternating-digit-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/muhammad-savad-m/leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/muhammad-savad-m/leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
+| [2769-find-the-maximum-achievable-number](https://github.com/muhammad-savad-m/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 ## Hash Table
 |  |
 | ------- |
