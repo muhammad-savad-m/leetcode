@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/muhammad-savad-m/leetcode/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/muhammad-savad-m/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/muhammad-savad-m/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1436-destination-city](https://github.com/muhammad-savad-m/leetcode/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/muhammad-savad-m/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/muhammad-savad-m/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/muhammad-savad-m/leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/muhammad-savad-m/leetcode/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/muhammad-savad-m/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/muhammad-savad-m/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1436-destination-city](https://github.com/muhammad-savad-m/leetcode/tree/master/1436-destination-city) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muhammad-savad-m/leetcode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1528-shuffle-string](https://github.com/muhammad-savad-m/leetcode/tree/master/1528-shuffle-string) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/muhammad-savad-m/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/muhammad-savad-m/leetcode/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/muhammad-savad-m/leetcode/tree/master/0283-move-zeroes) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/muhammad-savad-m/leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
+| [1436-destination-city](https://github.com/muhammad-savad-m/leetcode/tree/master/1436-destination-city) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/muhammad-savad-m/leetcode/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1512-number-of-good-pairs](https://github.com/muhammad-savad-m/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/muhammad-savad-m/leetcode/tree/master/1528-shuffle-string) |
