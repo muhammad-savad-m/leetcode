@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/muhammad-savad-m/leetcode/tree/master/2418-sort-the-people) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/muhammad-savad-m/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2942-find-words-containing-character](https://github.com/muhammad-savad-m/leetcode/tree/master/2942-find-words-containing-character) |
+| [3019-number-of-changing-keys](https://github.com/muhammad-savad-m/leetcode/tree/master/3019-number-of-changing-keys) |
 ## Recursion
 |  |
 | ------- |
