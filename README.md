@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/muhammad-savad-m/leetcode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhammad-savad-m/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2540-minimum-common-value](https://github.com/muhammad-savad-m/leetcode/tree/master/2540-minimum-common-value) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/muhammad-savad-m/leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/muhammad-savad-m/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2706-buy-two-chocolates](https://github.com/muhammad-savad-m/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/muhammad-savad-m/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/muhammad-savad-m/leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [2942-find-words-containing-character](https://github.com/muhammad-savad-m/leetcode/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/muhammad-savad-m/leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 ## Bit Manipulation
