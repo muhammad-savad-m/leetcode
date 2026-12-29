@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/muhammad-savad-m/leetcode/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/muhammad-savad-m/leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/muhammad-savad-m/leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3151-special-array-i](https://github.com/muhammad-savad-m/leetcode/tree/master/3151-special-array-i) |
 ## Bit Manipulation
 |  |
 | ------- |
